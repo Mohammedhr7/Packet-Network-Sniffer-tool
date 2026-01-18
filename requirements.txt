@@ -1,0 +1,3 @@
+# Requirements for Packet Sniffer
+# Note: This script uses only built-in Python libraries, so no external packages are required
+# The script depends on socket, struct, and textwrap which are part of the standard library
